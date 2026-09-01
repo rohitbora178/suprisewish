@@ -6,74 +6,236 @@ const AboutPage = ({ onNext, onBack }) => (
     <div>
       <ImageWithFallback
         className="disha-child-image"
-        src="/child.jpg"
-        alt="Disha"
+        src="https://panthernow.com/wp-content/uploads/IMG_2882.jpeg"
+        alt="Shraddha"
       />
     </div>
 
-    <h1 className="subTitle-con">More About Disha 💫</h1>
+    <h1 className="subTitle-con">More About My Shraddha ❤️</h1>
 
-    <p>Today, I feel truly honored to speak about someone very special — my dear friend, Disha Sandeep Chopda ❤️</p>
+    <p>
+      Today, I don't just want to write about someone special.
+      I want to write about the woman who became my wife, my partner,
+      and one of the most important people in my life — Shraddha ❤️
+    </p>
 
-    <p>There's also a small, funny moment that I'll always remember about how our friendship began 😊</p>
+    <p>
+      Everyone has a story, but Shraddha's story is one that I feel
+      lucky to know so closely. There are things about her that the
+      world may see, and then there are the little things that only
+      someone close to her gets to understand. ❤️
+    </p>
 
-    <p>When Disha first added me on Instagram, I honestly thought she was a gay! 😄 The reason? Her bio. I completely read it wrong and misunderstood everything — and that confusion was 100% my fault 🤦‍♂️</p>
+    <p>
+      Our story also has its own beginning — a beginning that I will
+      always remember. From the first time we met to the moments that
+      slowly brought us closer, every little memory became a part of
+      the journey that eventually brought us here — together as
+      husband and wife. 💕
+    </p>
 
-    <p>Later, when I actually got to know her, I realized how wrong I was… and we both had a good laugh about it 😂 When I told her this story, it turned into one of those light, unforgettable moments that still makes us smile ✨</p>
+    <p>
+      <strong>Our beginning:</strong> [Write here how you first met,
+      who approached whom, your first conversation, or the funny
+      incident that brought you closer.]
+    </p>
 
-    <p>Sometimes, the best friendships don't start perfectly — they start with little mistakes, funny misunderstandings, and then grow into something really special 💖 And that's exactly how it began with Disha 🌸</p>
+    <p>
+      What started as [friendship / conversations / family introduction /
+      something else] slowly became something much deeper. Somewhere
+      along the way, Shraddha became more than just a person in my life.
+      She became the person I wanted beside me. ❤️
+    </p>
 
-    <p>Disha is not just a name, it is a story of strength, determination, and quiet resilience 💪 At just 24 years of age, she is already walking a path that many only dream of 🌟 Currently, she is pursuing LLB along with Company Secretary studies — a combination that itself reflects her dedication, discipline, and ambition 📚</p>
+    <p>
+      Shraddha is someone with her own personality, dreams, strengths,
+      weaknesses, habits, and little quirks — and honestly, those are
+      the things that make her special to me. 😊
+    </p>
 
-    <p>Disha now lives in Shirur, but her roots are deeply connected to a small town called Khadus, where she spent her childhood at her dada-dadi's home 🏡 Those early years shaped her into the person she is today — grounded, respectful, and full of warmth 🤍</p>
+    <p>
+      She has always been someone who [describe her strongest quality:
+      caring, hardworking, emotional, strong, ambitious, family-oriented,
+      funny, patient, etc.]. What I admire most is the way she
+      [specific thing she does].
+    </p>
 
-    <p>From a young age, Disha has always been focused and intelligent 🧠 Coming from a Marathi medium background, she proved that language is never a barrier when determination speaks louder 💯 Her helpful nature and kind-hearted personality naturally attract people — she is someone everyone feels comfortable with 😊</p>
+    <p>
+      Her childhood and family have played an important role in shaping
+      the woman she is today. ❤️
+    </p>
 
-    <p>She is a perfect example of balance ⚖️ At home, she is a loving daughter — her mother is a homemaker, and her father is a businessman 👨‍👩‍👧 Disha stands as a strong support system for both 🤝 Whether it's helping her mother in daily work, taking care of her grandparents, or even managing her father's shop when he is not around — she handles everything with maturity beyond her age 💫</p>
+    <p>
+      Shraddha grew up in [place], surrounded by [family/background].
+      Her [mother/father/siblings/grandparents] have always been an
+      important part of her life, and the values she learned from them
+      can be seen in the person she has become today. 🏡❤️
+    </p>
 
-    <p>And she's not just responsible — she's also independent 🚗 She drives a car confidently, cooks delicious meals 🍲, and manages responsibilities like a pro 💼 In short, she is someone who can take care of everything and everyone ❤️</p>
+    <p>
+      One thing I truly admire about her is the way she cares about
+      the people she loves. Whether it is her family, friends, or me,
+      she has her own way of showing that she cares. Sometimes it may
+      be through words, sometimes through actions, and sometimes
+      through the smallest little things. 💖
+    </p>
 
-    <p>Disha is also deeply spiritual 🙏 Every Monday, she visits the Shiva temple at Ramling Shirur, finding peace and strength in her faith 🕉️ She also loves visiting Jain tirths, showing her connection with values and traditions 🌼</p>
+    <p>
+      Life has also given Shraddha her share of challenges.
+      [Write about the important struggles or difficult phase of her
+      life here.]
+    </p>
 
-    <p>But beyond all this strength and positivity, there is a side of her story that many may not see…</p>
+    <p>
+      Those experiences were not always easy, but they helped shape
+      her strength and maturity. They taught her things that no book
+      ever could — patience, courage, understanding, and the ability
+      to keep moving forward even when life becomes difficult. 🌈
+    </p>
 
-    <p>Life hasn't always been easy for Disha 💔</p>
+    <p>
+      And this is one of the reasons I respect her so much.
+      She may have difficult days, she may become emotional, she may
+      overthink sometimes, but she still finds a way to stand back up.
+      That strength is something I genuinely admire. ❤️
+    </p>
 
-    <p>At a very young age, she faced a heartbreaking loss — she lost her brother 😔 He was a civil engineer, someone she admired deeply 👷‍♂️ She often says how proud she is of him and the struggles he went through 💭 Losing him was not just losing a family member — it was losing a part of herself 💔 It shook her completely.</p>
+    <p>
+      Of course, Shraddha isn't serious all the time. 😄
+      She has a beautiful fun side too.
+    </p>
 
-    <p>For a moment, life scattered her…</p>
+    <p>
+      She loves [hobbies/interests], enjoys [favorite food], likes
+      [travel/music/movies/etc.], and has a special love for
+      [something unique about her]. ✨
+    </p>
 
-    <p>But what makes Disha truly special is what she did after that 🌈</p>
+    <p>
+      And there are those little things about her that make me smile —
+      [funny habit], [cute habit], [something she always says],
+      [something she does that you love]. 😂❤️
+    </p>
 
-    <p>She stood up again 💪</p>
+    <p>
+      These may look like small things to everyone else, but to me,
+      they are exactly the kind of memories that make loving someone
+      so beautiful.
+    </p>
 
-    <p>With courage in her heart and tears hidden behind her smile, she chose to move forward 🙂 And as if that wasn't enough, life tested her again with another major loss 💔 Yet again, she didn't give up. She gathered herself, stood strong, and continued to spread happiness around her ✨</p>
+    <p>
+      Shraddha also has dreams of her own. 🌟
+      She wants to [career dream / personal dream / family dream /
+      travel dream].
+    </p>
 
-    <p>That is Disha — even when she is hurting, she makes sure others are smiling 😊</p>
+    <p>
+      And I want to see her achieve every single one of them.
+      I want to be the person standing beside her, supporting her,
+      celebrating her successes, and reminding her of her strength
+      whenever she doubts herself. ❤️
+    </p>
 
-    <p>She dreams big — to become a successful Company Secretary and a lawyer ⚖️📚, and most importantly, to make her parents proud 👨‍👩‍👧💖</p>
+    <p>
+      Because being her husband isn't just about sharing the happy
+      moments. It means being there through the difficult days too.
+      It means listening, understanding, supporting, forgiving,
+      growing, and choosing each other again and again. 🤝❤️
+    </p>
 
-    <p>She also dreams of traveling the world 🌍 — especially visiting Turkey 🇹🇷 one day, and creating beautiful memories with her parents while exploring new places together ✈️❤️</p>
+    <p>
+      Our journey won't always be perfect. We may have disagreements,
+      misunderstandings, and difficult moments. But I don't want a
+      perfect relationship.
+    </p>
 
-    <p>And yes, there's one more dream — meeting her favorite cricketer, Rohit Sharma 🏏 someday. Knowing Disha, that day might not be too far away 😉✨</p>
+    <p>
+      I want a real one.
+    </p>
 
-    <p>She also has a fun and lively side 😄 She loves traveling ✈️, exploring new places 🌍, and trying new food 🍽️ Especially cheesecake 🍰 — if there's cheesecake around, you'll definitely find Disha smiling! And yes, she has a special love for Oreo chocolate 🍫</p>
+    <p>
+      A relationship where we laugh together, grow together,
+      make mistakes together, forgive each other, create memories,
+      and continue walking forward hand in hand. ❤️
+    </p>
 
-    <p>And here's a fun fact — her favorite sabji is Methi 🌿 (yes, Methi! 😄). While most people make faces hearing that, Disha somehow makes it sound like a five-star dish 😆 Only she can turn something simple like Methi into a favorite!</p>
+    <p>
+      When I look at Shraddha, I don't just see my wife.
+      I see my partner in this crazy journey called life.
+      I see someone with whom I want to experience ordinary mornings,
+      exciting adventures, family celebrations, difficult days,
+      silly arguments, endless laughter, and countless memories. 💕
+    </p>
 
-    <p>When you look at her, you see happiness, confidence, and strength 🌟 But when you truly know her, you realize — she is a warrior ⚔️ A girl who turned pain into power, loss into motivation, and challenges into stepping stones 💫</p>
+    <p>
+      There is still so much life ahead of us.
+      So many places to see. 🌍
+      So many things to experience.
+      So many photographs to take.
+      So many birthdays to celebrate.
+      And so many memories that are still waiting to be created. ✈️❤️
+    </p>
 
-    <p>Disha teaches us that life is not about how easy your journey is, but about how strong you become through your struggles 💯</p>
+    <p>
+      If I could wish one thing for Shraddha, it would be that she
+      always remembers how special she is.
+    </p>
 
-    <p>In the end, I just want to say —<br />Disha, you are an inspiration ❤️ Your story reminds us to never give up, to stay grounded, and to always keep moving forward no matter what life throws at us 🌈</p>
+    <p>
+      Not because she is perfect.
+      Not because everything in life has been easy.
+      But because she is herself — and that is more than enough. ❤️
+    </p>
 
-    <p>We are truly lucky to have you in our lives 🤍</p>
+    <p>
+      Shraddha, your story is still being written.
+      And I feel incredibly lucky that I get to be a part of it. 💖
+    </p>
 
-    <p>Thank you 🙏</p>
+    <p>
+      I don't know exactly what every chapter of our future will look
+      like, but I know who I want beside me while we write it.
+    </p>
+
+    <p>
+      <strong>You. ❤️</strong>
+    </p>
+
+    <p>
+      From the person you were when your journey began,
+      to the woman you are today, I am proud of you.
+      And I hope that years from now, when we look back at our life,
+      we will smile at everything we went through and everything
+      we built together. 🥹❤️
+    </p>
+
+    <p>
+      In the end, I just want to say —
+    </p>
+
+    <p>
+      Shraddha, you are not just a chapter in my life.
+      You are a part of the story I want to keep writing forever. ❤️
+    </p>
+
+    <p>
+      My wife. My partner. My person. ❤️
+    </p>
+
+    <p>
+      Here's to you, to us, and to all the beautiful chapters still
+      waiting for us. 🥂💕
+    </p>
+
+    <p>
+      I love you, Shraddha. ❤️
+    </p>
+
     <div className="button-container">
       <button onClick={onBack} className="back-arrow-btn">
         ←
       </button>
+
       <button onClick={onNext} className="next-btn">
         Share Your Thoughts →
       </button>
