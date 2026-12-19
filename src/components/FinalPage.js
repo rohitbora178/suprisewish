@@ -3,27 +3,24 @@ import React from 'react';
 const FinalPage = ({ onRestart }) => (
   <div className="final-page">
     <h1 className="final-title">
-      Happy Birthday, My Love Shraddha! 🎂❤️
+      Happy Birthday, Pranit! 🎂❤️
     </h1>
 
     <p className="final-message">
-      To my beautiful wife, my partner, and my favorite person —
-      may this birthday be the beginning of another beautiful year
-      filled with love, laughter, happiness, and countless memories
-      together. 💖✨
+      To my amazing boyfriend and favorite person — may this year bring
+      you joy, laughter, success, and everything you’ve been wishing for.
+      You deserve the very best. 💖✨
     </p>
 
     <p className="final-message">
-      No matter where life takes us, I will always be grateful that
-      I get to walk through it with you. Here's to many more birthdays,
-      adventures, silly moments, beautiful memories, and years of
-      choosing each other. 🥹❤️
+      I’m so grateful to have you in my life. Here’s to more adventures,
+      silly moments, celebrations, and beautiful memories together. 🥹❤️
     </p>
 
     <p className="final-message">
-      I love you, Shraddha. ❤️
+      I love you, Pranit. ❤️
       <br />
-      Happy Birthday, my wife, my partner, my forever. ♾️💍
+      Happy birthday, sweetheart. Here’s to us and all the good times ahead. ♾️
     </p>
 
     <div className="final-hearts">
@@ -31,7 +28,7 @@ const FinalPage = ({ onRestart }) => (
       <span>🎂</span>
       <span>💖</span>
       <span>🎁</span>
-      <span>💍</span>
+      <span>🥳</span>
       <span>✨</span>
     </div>
 

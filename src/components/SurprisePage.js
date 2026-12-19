@@ -2,7 +2,7 @@ import React from 'react';
 
 const SurprisePage = ({ onNext }) => (
   <div className="surprise-box">
-    <h1 className="subTitle-con">🎁 A Surprise For You</h1>
+    <h1 className="subTitle-con">🎁 A Birthday Surprise for Pranit</h1>
     <p className="subtitle">Tap the gift to open your message</p>
 
     <button className="button" onClick={onNext}>

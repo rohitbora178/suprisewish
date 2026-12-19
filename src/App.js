@@ -126,7 +126,6 @@ function App() {
 
   return (
     <ErrorBoundary>
-      {/* <audio ref={audioRef} src="/disha.mpeg" /> */}
       <div className="container">
         {renderPage()}
       </div>
