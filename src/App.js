@@ -74,12 +74,10 @@ function App() {
   }, [page]);
 
   useEffect(() => {
-    if ((page === 1.5 || page === 2) && !songPlayed && audioRef.current) {
-      audioRef.current.play().catch(err => console.log('Audio play failed:', err));
-      setSongPlayed(true);
-    } else if (page >= 3 && audioRef.current) {
-      audioRef.current.pause();
-      audioRef.current.currentTime = 0;
+    if (page === 1.5 && !songPlayed && audioRef.current) {
+      audioRef.current.play()
+        .then(() => setSongPlayed(true))
+        .catch((error) => console.error('Birthday song playback failed:', error));
     }
   }, [page, songPlayed]);
 
@@ -112,6 +110,10 @@ function App() {
         return <ReviewPage onNext={() => setPage(5)} onSubmit={handleSubmitReview} isSubmitting={isSubmitting} showSuccess={showSuccess} errorMessage={errorMessage} onBack={() => setPage(6)} />;
       case 5:
         return <FinalPage onRestart={() => {
+          if (audioRef.current) {
+            audioRef.current.pause();
+            audioRef.current.currentTime = 0;
+          }
           setPage(0);
           setCountdown(3);
           setReactionEmoji(null);
@@ -127,6 +129,11 @@ function App() {
   return (
     <ErrorBoundary>
       <div className="container">
+        <audio
+          ref={audioRef}
+          src={`${process.env.PUBLIC_URL}/assets/songs.mp3`}
+          preload="auto"
+        />
         {renderPage()}
       </div>
     </ErrorBoundary>
