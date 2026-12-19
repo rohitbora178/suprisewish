@@ -1,5 +1,6 @@
 import React from 'react';
 import ImageWithFallback from './ImageWithFallback';
+import birthdayPhotos from '../constants/birthdayPhotos';
 
 const MessagePage = ({
   onNext,
@@ -32,51 +33,51 @@ const MessagePage = ({
     <div className="cardHeader">
       <ImageWithFallback
         className="cardImage"
-        src="https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=1200&q=80"
-        alt="Colorful birthday celebration"
+        src={birthdayPhotos[10].src}
+        alt={birthdayPhotos[10].alt}
       />
     </div>
 
-    <h1 className="title">🎂 Happy Birthday, Pranit! 🎂</h1>
-    <h3 className="date">Today is all about celebrating you ❤️</h3>
+    <h1 className="title">🎂 Happy Birthday, Ajay! 🎂</h1>
+    <h3 className="date">Today, I’m celebrating the person who made my birthday so special ❤️</h3>
 
     <p className="message">
-      My dearest Pranit ❤️,
+      My dearest Ajay ❤️,
 
       <br /><br />
 
-      Happy birthday to the person who makes my days brighter just by
-      being in them. Today is all about you, and I hope it brings you
-      as much happiness as you bring to the people lucky enough to know you.
+      I keep thinking about my birthday — the cake, the smiles, and how
+      you made the whole day feel so full of love. Thank you for showing
+      up for me and turning a celebration into a memory I’ll always keep.
 
       <br /><br />
 
-      I love the way you can make an ordinary moment feel special. Your
-      warmth, your smile, your sense of humor, and all the little things
-      that make you you mean more to me than I can put into words.
+      It wasn’t just the cake or the photos; it was the care behind every
+      little moment. Having you beside me made me feel seen, cherished,
+      and very, very lucky.
 
       <br /><br />
 
-      Thank you for being my favorite person to talk to, laugh with,
-      make memories with, and look forward to seeing. I feel so lucky
-      to have you in my life and to call you my boyfriend.
+      Thank you for being my favorite person to laugh with, make memories
+      with, and turn an ordinary day into something wonderful. I’m so
+      grateful to have you in my life.
 
       <br /><br />
 
-      I hope this next year brings you exciting opportunities, peaceful
-      days, big wins, plenty of laughter, and everything your heart is
-      hoping for. You deserve to feel celebrated today and every day.
+      Today it’s my turn to celebrate you. I hope the year ahead brings
+      you happiness, exciting adventures, good health, big wins, and all
+      the love you so freely give to others.
 
       <br /><br />
 
-      Whatever this year has in store, I’ll be cheering you on and
-      reminding you how amazing you are. I can’t wait for all the
-      conversations, adventures, and little moments still ahead of us.
+      I’ll always be cheering you on, appreciating your kind heart, and
+      looking forward to every conversation, celebration, and little
+      moment still ahead of us.
 
       <br /><br />
 
-      Happy birthday, Pranit. I love you so much, and I’m grateful for
-      every moment we get to share. 🎂🎉❤️
+      Happy birthday, Ajay. Thank you for making my birthday beautiful —
+      now let me make yours just as special. I love you! 🎂🎉❤️
 
       <br /><br />
 

@@ -704,6 +704,21 @@ body::before {
   margin-top: 25px;
 }
 
+.memory-photo {
+  margin: 0;
+  padding: 10px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.72);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.memory-photo figcaption {
+  padding: 10px 4px 2px;
+  color: var(--text-primary);
+  font-size: 0.95em;
+  line-height: 1.5;
+}
+
 .gallery-img {
   width: 100%;
   height: 180px;

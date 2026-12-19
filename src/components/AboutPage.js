@@ -1,62 +1,58 @@
 import React from 'react';
 import ImageWithFallback from './ImageWithFallback';
+import birthdayPhotos from '../constants/birthdayPhotos';
 
 const AboutPage = ({ onNext, onBack }) => (
   <div className="about-page">
     <div>
       <ImageWithFallback
         className="about-image"
-        src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1200&q=80"
-        alt="A festive celebration with lights"
+        src={birthdayPhotos[2].src}
+        alt={birthdayPhotos[2].alt}
       />
     </div>
 
-    <h1 className="subTitle-con">A Little More About You, Pranit ❤️</h1>
+    <h1 className="subTitle-con">A Little More About You, Ajay ❤️</h1>
 
     <p>
-      Today, I want to celebrate the person you are and all the ways
-      you make life a little brighter. You’re my favorite person, my
-      best friend, and the boyfriend I feel so lucky to have. ❤️
+      Ajay, you made my birthday feel warm, joyful, and completely
+      unforgettable. I’m still smiling when I think about celebrating
+      together — especially that cake and all the laughter around it. ❤️
     </p>
 
     <p>
-      I admire your kindness, your sense of humor, and the way you bring
-      your own energy to every moment. There’s something special about
-      being around you that makes even an ordinary day feel better.
+      It means so much that you made the effort to celebrate me. You have
+      a way of making the people around you feel cared for, and I’m so
+      grateful I got to feel that love on my special day.
     </p>
 
     <p>
-      Thank you for listening, making me laugh, sharing your time with
-      me, and being someone I can count on. I treasure the little things
-      we share just as much as the big moments.
+      I love your smile, your kind heart, and the happiness you bring to
+      even the simplest moments. Being with you is one of my favorite
+      things.
     </p>
 
     <p>
-      I hope this new year of your life brings you confidence, success,
-      good health, and plenty of reasons to smile. Keep chasing the
-      things that matter to you — I’ll always be cheering you on. 🌟
+      Now it’s my turn to wish you a year filled with good health, big
+      dreams, new adventures, and so many reasons to smile. You deserve
+      to feel celebrated every day. 🌟
     </p>
 
     <p>
-      I hope you feel appreciated not only today, but every day. You
-      deserve all the happiness, laughter, and love coming your way.
+      Thank you for the thoughtful birthday, the sweet memories, and
+      being someone I can count on. I’ll always treasure the little
+      things we share just as much as the big moments.
     </p>
 
     <p>
-      I’m grateful for the story we’re writing together: for the
-      conversations, the laughter, the support, and every new memory.
-      I can’t wait to see what the next chapter brings. 💕
+      I’m grateful for our story — for the laughter, the support, and
+      every new memory. I can’t wait to see what our next chapter brings.
+      💕
     </p>
 
     <p>
-      Pranit, you make my world better simply by being in it. Thank you
-      for being you — my person, my favorite hello, and the one I love.
-      ❤️
-    </p>
-
-    <p>
-      Happy birthday, sweetheart. I love you, and I hope your day is as
-      wonderful as you are. 🎂🥂
+      Happy birthday, Ajay. I love you, and I hope your day feels as
+      wonderful and special as the birthday you gave me. 🎂🥂
     </p>
 
     <div className="button-container">
